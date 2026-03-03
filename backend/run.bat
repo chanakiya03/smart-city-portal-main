@@ -1,0 +1,3 @@
+@echo off
+echo Starting Django Development Server on port 8000...
+venv\Scripts\python.exe manage.py runserver
